@@ -1,13 +1,44 @@
+<!DOCTYPE html>
 <html>
+  <head>
+    <title>HTML table example</title>
+  </head>
   <body>
-    <h3>computer components</h3>
-    <dl>
-      <dt>HTML</dt>
-      <dd>hyper text markup language</dd>
-      <dt>CSS</dt>
-      <dd>cascading style sheets</dd>
-      <dd>HTTP</dd>
-      <dd>hypertext transfer protocol</dd>
-    </dl>
+   <h2>Student Information</h2>
+   <table border="1" cellpadding="0">
+    <thead>
+     <tr>
+       <th>roll no.</th>
+       <th>name</th>
+       <th>subject</th>
+       <th>marks</th>
+     </tr>
+     </thead>
+     <tbody>
+      <tr>
+        <td rowspan="2">101</td>
+        <td rowspan="2">ram</td>
+        <td>computer</td>
+        <td>85</td>
+      </tr>
+      <tr>
+        <td>english</td>
+        <td>75</td>
+      </tr>
+      <tr>
+        <td>103</td>
+        <td>shyam</td>
+        <td>computer</td>
+        <td>90</td>
+      </tr>
+     </tbody>
+     <tfoot>
+      <tr>
+        <td colspan="3">total students</td>
+        <td>2</td>
+      </tr>
+     </tfoot>
+     </table>
   </body>
 </html>
+     
