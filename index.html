@@ -1,45 +1,76 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Fruits and Veggies</title>
+  <title>Student Registration</title>
 </head>
-<body>
-
-  <table border="2" cellspacing="3">
-    <tr>
-      <th colspan="2">Veggies</th>
-      <th colspan="2">Fruits</th>
-      <th></th>
-    </tr>
-    <tr>
-      <td colspan="2">Yellow Pepper</td>
-      <td rowspan="2">Banana</td>
-      <td rowspan="2">Orange</td>
-      <th rowspan="3">Yellow</th>
-    </tr>
-    <tr>
-      <td colspan="2">Yellow Zucchini</td>
-    </tr>
-    <tr>
-      <td>Pumpkin</td>
-      <td>Corn</td>
-      <td colspan="2">Pineapple</td>
-    </tr>
-    <tr>
-      <td colspan="2">Red Pepper</td>
-      <td rowspan="2">Strawberry</td>
-      <td rowspan="2">Watermelon</td>
-      <th rowspan="3">Red</th>
-    </tr>
-    <tr>
-      <td>Beet</td>
-      <td>Tomato</td>
-    </tr>
-    <tr>
-      <td colspan="2">Radishes</td>
-      <td colspan="2">Cherries</td>
-    </tr>
-  </table>
-
+<body bgcolor="lightblue">
+   <h1 align="center">student registration form</h1>
+   <form action="" method="post" enctype="multipart/form-data">
+    <fieldset>
+      <legend>personal information</legend>
+      Full name:
+      <input type="text" name="fullname" placeholder="enter your full name" required>
+      <br><br>
+      password:
+      <input type="password" name="password" placeholder="enter password" required>
+      <br><br>
+      Gender:
+      <input type="radio" name="gender" value="Male"> male
+      <input type="radio" name="gender" value="Female"> female
+      <input type="radio" name="gender" value="Other"> other
+      <br><br>
+      Date of Birth:
+      <input type="date" name="dob">
+      <br><br>
+      Email id:
+      <input type="email" name="email" placeholder="Enter email">
+      <br><br>
+      phone number:
+      <input type="tel" name="phone" placeholder="enter phone number">
+      <br><br>
+    </fieldset>
+    <br>
+    <fieldset>
+      <legend>academic information</legend>
+      Select Faculty:
+      <select name="faculty">
+        <option value="">--Select faculty--</option>
+        <option value="BIM">BIM</option>
+        <option value="BBS">BBS</option>
+        <option value="BIT">BIT</option>
+        <option value="BCA">BCA</option>
+      </select>
+      <br><br>
+      Year:
+      <input type="radio"name="year" value="First"> First
+      <input type="radio"name="year" value="Second"> Second
+      <input type="radio"name="year" value="Third"> Third
+      <input type="radio"name="year" value="Fourth"> Fourth
+      <br><br>
+      Hobbies:
+      <input type="checkbox" name="hobbies" value="Reading"> Reading
+      <input type="checkbox" name="hobbies" value="Sports"> Sports
+      <input type="checkbox" name="hobbies" value="Music"> Music
+      <input type="checkbox" name="hobbies" value="coding"> Coding
+      <br><br>
+    </fieldset> 
+    <br>
+    <fieldset>
+      <legend>other information</legend>
+    Address:
+    <br>
+    <textarea name="address" placeholder="enter your address"></textarea>
+    <br><br>
+    Uploade photo:
+    <input type="file" name="photo" accept="image/*">
+    <br><br>
+    <input type="hidden" name="student_id" value="101">
+    </fieldset>
+    <br>
+    <div align="center">
+      <input type="submit" value="Register">
+      <input type="reset" value="Clear Form">
+    </div>
+   </form>
 </body>
 </html>
